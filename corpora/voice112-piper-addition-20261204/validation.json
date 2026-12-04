@@ -1,0 +1,11 @@
+{
+  "files": 202,
+  "actions": 28,
+  "gender": "female",
+  "engine": "piper",
+  "format": "PCM16 mono 16kHz",
+  "allSha256Matched": true,
+  "oldCorpusUntouched": true,
+  "original101HoldoutPhrasesNotSynthesized": true,
+  "tableSha256": "32dfeb8e373672f3edd347052886aa3e9d80d21fbdb905343ec3389f1e407982"
+}

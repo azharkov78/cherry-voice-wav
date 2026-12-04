@@ -1,0 +1,15 @@
+{
+  "model": "ru_RU-irina-medium.onnx",
+  "modelSha256": "8ff38212d23da300bbe3705c645e6e5b9475f0bfde01558eb17813e22acaaaaa",
+  "configSha256": "c2ec28bb38e2b59e93b959b3e40348c1afebbd272f30fed5d41205d08e98a9d7",
+  "voices": {
+    "piper-irina": {
+      "gender": "female",
+      "count": 202
+    }
+  },
+  "sourcePhrasesSha256": "3e6230c568878cac36cb4ba7b1f5179007f064f01bde3aae0808452dea136d1f",
+  "reservedOriginalHoldoutPhrases": 101,
+  "elapsedSeconds": 25,
+  "syntheticOnly": true
+}
