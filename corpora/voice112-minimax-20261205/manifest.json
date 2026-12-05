@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "status": "final-authorized-run-exhausted-with-two-timeouts",
+  "plannedJobs": 404,
+  "successfulWav": 402,
+  "failedJobs": [
+    {
+      "ordinal": 149,
+      "jobId": "Russian_BrightHeroine-car-0223",
+      "reason": "timeout",
+      "evidenceBasis": "Sole operator/coordinator report; absent from verified success rows."
+    },
+    {
+      "ordinal": 286,
+      "jobId": "Russian_ReliableMan-car-0125",
+      "reason": "timeout",
+      "evidenceBasis": "Sole operator/coordinator report; absent from verified success rows."
+    }
+  ],
+  "unknownOutcomeJobs": 0,
+  "undispatchedJobs": 0,
+  "voices": {
+    "Russian_BrightHeroine": 201,
+    "Russian_ReliableMan": 201
+  },
+  "genders": {
+    "female": 201,
+    "male": 201
+  },
+  "actionCounts": {
+    "setDaylight": 8,
+    "setAmbientLight": 8,
+    "setAmbientLightMusicRhythm": 8,
+    "setAmbientLightDriveModeBinding": 8,
+    "setFrontLeftSeatHeat": 16,
+    "setFrontLeftSeatVent": 16,
+    "setFrontRightSeatHeat": 16,
+    "setFrontRightSeatVent": 16,
+    "setRearLeftSeatHeat": 16,
+    "setRearLeftSeatVent": 16,
+    "setRearRightSeatHeat": 16,
+    "setRearRightSeatVent": 16,
+    "setSunshade": 7,
+    "setAmbientLightColor": 36,
+    "setAmbientLightBrightness": 24,
+    "setClimatePower": 8,
+    "setClimateFrontMaxDefrost": 8,
+    "setClimateWindshieldHeating": 8,
+    "setClimateRearDefrost": 8,
+    "setClimateMirrorHeating": 8,
+    "setClimateAuto": 8,
+    "setClimateAc": 8,
+    "setClimateRecirculation": 8,
+    "setClimateSync": 7,
+    "setClimateSteeringWheelHeating": 8,
+    "setClimateTemperature": 56,
+    "setClimateFanLevel": 20,
+    "setClimateAirflowMode": 20
+  },
+  "split": "train",
+  "holdoutIntersection": 0,
+  "engine": "minimax",
+  "model": "speech-2.8-turbo",
+  "locale": "ru-RU",
+  "format": {
+    "sampleRate": 16000,
+    "channels": 1,
+    "sampleWidthBytes": 2,
+    "encoding": "PCM16_LE",
+    "maxSeconds": 8
+  },
+  "sourceJobsSha256": "21f8c3bf6d7df68a50d6b95f3ce02520f118e6eebd5dbb12aecb59702dcf93cf",
+  "sourcePhraseTableSha256": "32dfeb8e373672f3edd347052886aa3e9d80d21fbdb905343ec3389f1e407982",
+  "aggregateInputSha256": "82a6816a42938f0f7e36847fe61b07489a5591c257ab2f888ef9e06d8240fe01",
+  "portableCorpusSha256": "e1c6bb48d6ec1eb3ac19552ec0e88b2bba6de8503c45f50afa9993af37c3707a",
+  "tableSha256": "839ba2cd339eecb3f2cf83866a986774ed9e4a2a886f543daf4d4bcca438502c",
+  "independentValidationSha256": "ba5553eacea4c2ae7ec75c34dd7915a86098322b8d414f9a02722a65ca2a03d7",
+  "wavBytes": 35906808,
+  "original284Unchanged": true,
+  "notClaimed": [
+    "404 successful recordings",
+    "STT import or model training",
+    "Recognition quality improvement",
+    "Live microphone or physical vehicle test"
+  ]
+}
